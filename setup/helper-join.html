@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join a business on Trove</title>
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<header><b>TROVE.farm</b></header>
+<main>
+  <h1 id="title">You have been invited to help on Trove</h1>
+  <div class="panel">
+    <p>This link opens the Trove app. It has opened this page instead, which means Trove is not on this phone yet, or the phone did not hand the link to it.</p>
+    <a class="button" id="open" href="#">Open in Trove</a>
+  </div>
+  <div class="panel" id="codePanel" hidden>
+    <p class="muted">If the button does nothing, open Trove yourself and enter this invite code:</p>
+    <p class="code" id="code"></p>
+  </div>
+  <div class="panel">
+    <p><b>No Trove on this phone yet?</b></p>
+    <ol>
+      <li>Install Trove: <a href="https://apps.apple.com/app/id6811790932">iPhone or iPad</a> · <a href="https://play.google.com/store/apps/details?id=com.californiaroadtrust.trove">Android</a></li>
+      <li>Come back to the invitation and tap its link again.</li>
+    </ol>
+  </div>
+  <p class="muted">Trove is a farm diary that keeps its records on your own phone. <a href="https://trove.farm">trove.farm</a></p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var code = (q.get('code') || '').replace(/\D+/g, '');
+  var business = q.get('company_name');
+  if (business) document.getElementById('title').textContent = business + ' has invited you to help on Trove';
+  if (code.length === 6) {
+    document.getElementById('code').textContent = code.slice(0, 3) + '-' + code.slice(3);
+    document.getElementById('codePanel').hidden = false;
+  }
+  document.getElementById('open').href = 'trove://setup/helper-join' + location.search;
+})();
+</script>
+</body>
+</html>

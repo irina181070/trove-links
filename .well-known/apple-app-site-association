@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["AP23U2NU5V.com.californiaroadtrust.trove"],
+        "components": [
+          { "/": "/setup/helper-join" },
+          { "/": "/settings/approve-join" }
+        ]
+      }
+    ]
+  }
+}

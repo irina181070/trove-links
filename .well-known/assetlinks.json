@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.californiaroadtrust.trove",
+      "sha256_cert_fingerprints": [
+        "40:27:68:60:B4:B8:40:B4:5D:4C:BE:43:8D:B7:8E:15:C3:3D:E4:EA:38:DE:7E:7F:06:2D:D5:DD:64:67:D9:80",
+        "7D:CD:49:5C:3C:55:A5:33:40:F2:0F:9F:20:B1:EF:07:56:74:E3:DE:28:C5:64:DF:71:50:F3:F5:67:3F:FC:4F"
+      ]
+    }
+  }
+]

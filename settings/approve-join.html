@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Confirm a helper on Trove</title>
+<link rel="stylesheet" href="/page.css">
+</head>
+<body>
+<header><b>TROVE.farm</b></header>
+<main>
+  <h1>A helper has accepted your invitation</h1>
+  <div class="panel">
+    <p>This link opens the Trove app on the phone that sent the invitation. It has opened this page instead.</p>
+    <a class="button" id="open" href="#">Open in Trove</a>
+  </div>
+  <div class="panel">
+    <p><b>If the button does nothing</b></p>
+    <ol>
+      <li>Go back to the helper’s message and copy the whole message.</li>
+      <li>Open Trove, then Settings, then Helpers.</li>
+      <li>Tap “The link won’t open? Paste the helper’s message” and paste it.</li>
+    </ol>
+  </div>
+  <p class="muted">Open this on the phone that keeps your Trove business, not on another device. <a href="https://trove.farm">trove.farm</a></p>
+</main>
+<script>
+document.getElementById('open').href = 'trove://settings/approve-join' + location.search;
+</script>
+</body>
+</html>
